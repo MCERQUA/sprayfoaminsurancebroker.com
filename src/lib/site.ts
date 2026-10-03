@@ -17,7 +17,7 @@ export const SITE = {
   founded: 2005,
   npn: "8608479",
   address: {
-    street: "12220 E Riggs Road, Suite #105",
+    street: "12220 E Riggs Rd, Suite #104",
     city: "Chandler",
     state: "AZ",
     zip: "85249",
@@ -157,10 +157,4 @@ export const STATS = [
   { value: 20, suffix: "+", label: "Years brokering specialty contractor coverage", prefix: "" },
   { value: 15, suffix: " min", label: "Average quote turnaround", prefix: "" },
   { value: 50, suffix: "", label: "States licensed & writing", prefix: "" },
-] as const;
-
-export const TESTIMONIALS = [
-  { quote: "My previous broker sent me one quote and called it a market. This broker shopped five carriers, explained the differences in the policy forms, and saved me nearly $3,000 on GL and WC — with better completed-operations coverage than I had before.", name: "Marcus T.", role: "Owner / Applicator", location: "Texas" },
-  { quote: "I'd been declined twice for GL because of chemical exposure. They went to E&S markets I didn't even know existed, got three competing quotes, and placed a policy with real CPL included — in less than a week.", name: "Denise R.", role: "Operations Manager", location: "Florida" },
-  { quote: "The broker comparison on my inland marine was eye-opening. Three carriers quoted the same rig at replacement cost but with completely different deductibles and breakdown endorsements. They explained each one and let me choose — that's what a broker should do.", name: "Kevin W.", role: "Spray Foam Contractor", location: "Ohio" },
 ] as const;

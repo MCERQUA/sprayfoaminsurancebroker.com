@@ -51,11 +51,6 @@ export const COPY = {
   process: {
     lead: "No one-quote brokers. We shop the full market — admitted, specialty, and E&S — compare policy forms and pricing, and present the best options with a clear explanation of what differs.",
   },
-  testimonials: {
-    eyebrow: "From spray foam contractors",
-    h2Lead: "Contractors who let a broker",
-    h2Highlight: "shop the market for them",
-  },
   finalCta: {
     h2Lead: "Let a Broker Shop the Market",
     h2Highlight: "for your spray foam business.",
